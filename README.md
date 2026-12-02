@@ -91,7 +91,7 @@ npm run preview
 - **LinkedIn:** [linkedin.com/in/emmahicks01](https://www.linkedin.com/in/emmahicks01)
 - **GitHub:** [github.com/emma-on-github](https://github.com/emma-on-github)
 - **Kaggle:** [kaggle.com/emmahicks](https://www.kaggle.com/emmahicks)
-- **Tableau Public:** [Interactive OSINT Operations Framework](https://public.tableau.com/app/profile/emmahicks/viz/InteractiveOSINTOperationsFramework/Dashboard1)
+- **Tableau Public:** [public.tableau.com/app/profile/emmahicks/vizzes](https://public.tableau.com/app/profile/emmahicks/vizzes)
 - **Credly:** [credly.com/users/emma-louise-hicks](https://www.credly.com/users/emma-louise-hicks)
 - **myGwork:** [Emma Hicks on myGwork](https://www.mygwork.com/en/members/professionals/emma-hicks/detail)
 

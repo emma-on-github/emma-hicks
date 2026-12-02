@@ -8,17 +8,17 @@ export function Hero() {
 
         {/* 2-Column Split-Screen Hero */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
-          <div className="lg:col-span-6">
-            <p className="text-lg sm:text-[18px] leading-[1.75] text-[#0F172A] font-medium">
+          <div className="lg:col-span-5">
+            <p className="text-base sm:text-[17px] leading-[1.75] text-[#0F172A] font-medium">
               Data &amp; Systems Administrator with 20 years’ experience delivering accurate data management across the
               charity, education and engineering sectors. Proven track record in optimising MIS, CRM, Financial
               Management Systems (FMS), and Excel, backed by recent professional development in SQL, Python, and AI.
             </p>
           </div>
 
-          {/* Right Column: Compact Uploaded Banner */}
-          <div className="lg:col-span-6 flex justify-center lg:justify-end">
-            <div className="w-full max-w-[540px] rounded-xl overflow-hidden border border-[#E2E8F0] bg-white shadow-xs">
+          {/* Right Column: Slightly Larger Uploaded Banner */}
+          <div className="lg:col-span-7 flex justify-center lg:justify-end">
+            <div className="w-full max-w-[660px] rounded-xl overflow-hidden border border-[#E2E8F0] bg-white shadow-xs">
               <ResilientImage
                 src="/assets/aistudio/Data_and_Systems_Innovation_Banner_151ca9f7.png"
                 alt="Data & Systems Administrator — Experience, Insight, Solutions across Charity, Education, Engineering, Data Management, MIS & CRM Systems, Financial Management Systems (FMS), Excel, SQL, Python, and AI"

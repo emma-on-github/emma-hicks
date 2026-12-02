@@ -61,8 +61,8 @@ export const SOCIAL_PROFILES: SocialProfile[] = [
   },
   {
     name: 'Tableau Public',
-    url: 'https://public.tableau.com/app/profile/emmahicks/viz/InteractiveOSINTOperationsFramework/Dashboard1',
-    label: 'Tableau Public interactive dashboard',
+    url: 'https://public.tableau.com/app/profile/emmahicks/vizzes',
+    label: 'Tableau Public visualisations',
     key: 'tableau',
   },
   {

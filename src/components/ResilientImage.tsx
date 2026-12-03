@@ -19,18 +19,35 @@ export function ResilientImage({
   const [hasError, setHasError] = useState(false);
 
   if (hasError) {
+    if (fallbackVariant === 'logo') {
+      return (
+        <div
+          role="img"
+          aria-label={alt}
+          className={`flex flex-col items-center justify-center gap-1.5 rounded-lg border border-dashed border-slate-300 bg-slate-50 px-5 py-6 text-center ${className}`}
+        >
+          <span className="text-sm font-bold tracking-tight text-[#0F172A]">
+            {fallbackTitle || alt}
+          </span>
+          <span className="text-xs text-slate-500">
+            Logo file pending upload
+          </span>
+        </div>
+      );
+    }
+
     return (
       <div
         role="img"
         aria-label={alt}
-        className={`flex flex-col items-center justify-center gap-2 bg-slate-100 dark:bg-slate-800/80 text-slate-500 dark:text-slate-400 p-4 text-center ${className}`}
+        className={`flex flex-col items-center justify-center gap-2 bg-slate-100 text-slate-500 p-4 text-center ${className}`}
       >
         {fallbackVariant === 'badge' ? (
-          <Award className="w-8 h-8 text-[#0D9488] dark:text-[#2DD4BF]" aria-hidden="true" />
+          <Award className="w-8 h-8 text-[#0D9488]" aria-hidden="true" />
         ) : (
-          <ImageOff className="w-7 h-7 text-slate-400 dark:text-slate-500" aria-hidden="true" />
+          <ImageOff className="w-7 h-7 text-slate-400" aria-hidden="true" />
         )}
-        <span className="text-xs font-medium text-slate-600 dark:text-slate-300 max-w-[18ch] leading-snug">
+        <span className="text-xs font-medium text-slate-600 max-w-[18ch] leading-snug">
           {fallbackTitle || alt}
         </span>
       </div>

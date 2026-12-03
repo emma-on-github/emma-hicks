@@ -165,27 +165,27 @@ export const MEMBERSHIPS: MembershipItem[] = [
 export const DIGITAL_BADGES: BadgeItem[] = [
   {
     id: 'badge-1',
-    imageUrl: 'https://github.com/user-attachments/assets/afd2f2a8-98a1-4f2f-a071-31ce52f8f9f8',
-    title: 'Digital Certification Badge 1',
-    issuer: 'Verified Digital Credential',
+    imageUrl: '/assets/aistudio/pin-professional_1c27103a.jpg',
+    title: 'BCS Professional Member (MBCS)',
+    issuer: 'BCS – The Chartered Institute for IT',
   },
   {
     id: 'badge-2',
-    imageUrl: 'https://github.com/user-attachments/assets/71b34146-5e70-4a31-b228-1eb16a6622d3',
-    title: 'Digital Certification Badge 2',
-    issuer: 'Verified Digital Credential',
+    imageUrl: '/assets/aistudio/google-ai-professional-certificate_edd03ed9.png',
+    title: 'Google AI Professional Certificate',
+    issuer: 'Google · Coursera',
   },
   {
     id: 'badge-3',
-    imageUrl: 'https://github.com/user-attachments/assets/d1e8885d-ff7a-4ab2-903b-d5aed1650390',
-    title: 'Digital Certification Badge 3',
-    issuer: 'Verified Digital Credential',
+    imageUrl: '/assets/aistudio/7396_Ethical_Artificial_Intelligence__AI__badge_1680297_ef859fac.png',
+    title: 'Certificate in Ethical Artificial Intelligence (AI)',
+    issuer: 'ACCA & CISI',
   },
   {
     id: 'badge-4',
-    imageUrl: 'https://github.com/user-attachments/assets/8ebe6908-628f-4d10-bfd4-255a3cd78f70',
-    title: 'Digital Certification Badge 4',
-    issuer: 'Verified Digital Credential',
+    imageUrl: '/assets/aistudio/Sustainability_Frameworks_Ethics_Certificate_badgeA_1920316_b3b7be68.png',
+    title: 'Certificate in Sustainability Frameworks and Ethics',
+    issuer: 'ACCA',
   },
 ];
 
@@ -235,7 +235,7 @@ export const EDUCATION_ITEMS: EducationItem[] = [
 ];
 
 export const PROSTATE_CANCER_UK = {
-  logoUrl: 'https://github.com/user-attachments/assets/98d5fbc1-a6dc-4a9d-8546-eadd2db56f1b',
+  logoUrl: '/assets/aistudio/pcuk_supporting_black_rgb_supporting-1_ae65ebd0.png',
   url: 'https://prostatecanceruk.org',
   charityNumbers:
     'Prostate Cancer UK is a registered charity in England and Wales (1005541) and in Scotland (SC039332). Registered company 02653887.',

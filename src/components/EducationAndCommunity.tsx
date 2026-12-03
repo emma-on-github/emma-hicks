@@ -48,13 +48,13 @@ export function EducationAndCommunity() {
         <div className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
           <div className="bg-white border border-[#E2E8F0] rounded-xl p-6 sm:p-10">
             <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
-              <div className="md:col-span-4 lg:col-span-4 flex items-center justify-center bg-white rounded-xl p-8">
+              <div className="md:col-span-4 lg:col-span-4 flex items-center justify-center bg-white rounded-xl p-4">
                 <ResilientImage
                   src={PROSTATE_CANCER_UK.logoUrl}
                   alt="Supporting Prostate Cancer UK"
                   fallbackTitle="Supporting Prostate Cancer UK"
                   fallbackVariant="logo"
-                  className="w-full max-w-[220px] h-auto object-contain"
+                  className="w-full max-w-[260px] h-auto object-contain"
                 />
               </div>
 

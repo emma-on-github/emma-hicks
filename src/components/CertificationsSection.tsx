@@ -97,7 +97,7 @@ export function CertificationsSection() {
         {/* Visual Badge Showcase: 4 badges in a clean horizontal row */}
         <div>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-5 sm:gap-6">
-            {DIGITAL_BADGES.map((badge, index) => (
+            {DIGITAL_BADGES.map((badge) => (
               <button
                 key={badge.id}
                 type="button"
@@ -107,7 +107,7 @@ export function CertificationsSection() {
               >
                 <ResilientImage
                   src={badge.imageUrl}
-                  alt={`Emma Hicks verified digital certification badge ${index + 1}`}
+                  alt={badge.title}
                   fallbackTitle={badge.title}
                   fallbackVariant="badge"
                   className="w-full h-full object-contain"
@@ -151,7 +151,10 @@ export function CertificationsSection() {
                 className="w-full h-full object-contain"
               />
             </div>
-            <p className="mt-4 text-center font-mono text-xs text-slate-500 dark:text-slate-400">
+            <h4 className="mt-4 text-center text-base font-bold text-[#0F172A]">
+              {selectedBadge.title}
+            </h4>
+            <p className="mt-1 text-center font-mono text-xs text-slate-500">
               {selectedBadge.issuer}
             </p>
           </div>

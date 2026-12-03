@@ -38,7 +38,7 @@ export function Hero() {
             </p>
           </div>
           <div className="p-5 sm:p-6">
-            <p className="text-2xl font-bold text-[#0F172A] tabular-nums tracking-tight">5 Verified</p>
+            <p className="text-2xl font-bold text-[#0F172A] tabular-nums tracking-tight">5 Verified Skills</p>
             <p className="mt-1 text-xs sm:text-sm text-slate-600">
               SQL, MySQL, PostgreSQL, Python &amp; Pandas
             </p>

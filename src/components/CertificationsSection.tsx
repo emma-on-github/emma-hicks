@@ -80,11 +80,8 @@ export function CertificationsSection() {
               Specialist certificates in governance, ethical AI, fintech, and financial analytics.
             </p>
             <ul className="divide-y divide-slate-100 dark:divide-slate-800">
-              {ACCA_CERTIFICATES.map((title, index) => (
-                <li key={title} className="py-3.5 first:pt-0 last:pb-0 flex items-baseline gap-3">
-                  <span className="font-mono text-xs text-[#0D9488] dark:text-[#2DD4BF] tabular-nums shrink-0">
-                    0{index + 1}
-                  </span>
+              {ACCA_CERTIFICATES.map((title) => (
+                <li key={title} className="py-3.5 first:pt-0 last:pb-0">
                   <span className="text-sm sm:text-[15px] font-medium text-[#0F172A] dark:text-slate-100">
                     {title}
                   </span>
